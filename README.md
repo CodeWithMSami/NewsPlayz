@@ -1,18 +1,57 @@
-# React + Vite
+# NewsPlayz
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+NewsPlayz is a React + Vite news aggregator built as a project for [CodeWithMSami](https://github.com/CodeWithMSami).
 
-Currently, two official plugins are available:
+It displays top headlines from NewsAPI with category navigation, infinite scrolling, and a top loading progress bar.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
 
-## React Compiler
+- React 19 + Vite
+- Bootstrap 5 UI
+- React Router v7 routing
+- Infinite scroll news feed
+- Top loading bar indicator
+- NewsAPI integration via `.env`
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+## Setup
 
-Note: This will impact Vite dev & build performances.
+1. Install dependencies:
+   ```bash
+   npm install
+   ```
+2. Create a `.env` file in the project root.
+3. Add your NewsAPI key:
+   ```env
+   VITE_NEWS_API_KEY=your_api_key_here
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-## Expanding the ESLint configuration
+## Usage
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- Open `http://localhost:5173`
+- Use the navigation links to switch between categories
+- Scroll down to load more articles automatically
+
+## Build
+
+```bash
+npm run build
+```
+
+## Preview production build
+
+```bash
+npm run preview
+```
+
+## Notes
+
+- Make sure the API key is prefixed with `VITE_` because Vite exposes environment variables through `import.meta.env`.
+- If the key is missing, the app displays a message prompting for the key.
+
+## About
+
+This repository is maintained as a CodeWithMSami project and demonstrates a small news app built with modern React tooling.
